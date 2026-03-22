@@ -1,0 +1,50 @@
+/* MOBILE (mặc định) */
+body {
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box {
+    width: 90%;
+    margin: 10px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+}
+
+
+/* 🔥 TABLET (>= 772px) */
+@media screen and (min-width: 772px) {
+
+    .container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .box {
+        width: 45%;
+    }
+
+    img {
+        max-height: 30vh;
+    }
+}
+
+
+/* 🔥 DESKTOP (>= 998px) */
+@media screen and (min-width: 998px) {
+
+    .box {
+        width: 30%;
+    }
+}
